@@ -25,3 +25,15 @@ The closure modules read frozen molecule-level predictions and do not train a mo
 - Install RapidFuzz 3.14.3 for the pinned edit-distance computation in C. Other analysis dependencies follow the environment inventory.
 - Run **python src/closure_summary.py** after all three analyses for aggregate tables and dependency records. Outputs go to submission_JCIM/closure_results. In a public reproduction layout, the private original-document freeze snapshot is absent. The summary still verifies the complete matrix and records hashes of the local prediction inputs.
 - **python src/closure_figures.py** generates the closure plots from the summaries. Then run **python src/closure_case_figure.py** with the frozen molecule-level predictions and reconstructed-pair CSV to render the final Fig. 5 and TOC and write exact case provenance.
+
+## D–F extensions
+
+With the frozen predictions and features in place, run the existing closure analyses A, B and C above to generate their split-level files. In particular, B expects tables/table3-per-seed.csv, generated in step 4. If you already have the matching A–C results archive, extract its CSV files into submission_JCIM/closure_results/ instead of replaying A–C.
+
+From the repository root, run:
+
+    python src/closure_ext_run.py D
+    python src/closure_ext_run.py E
+    python src/closure_ext_run.py F
+
+Add --smoke to any command to exercise three frozen cases without writing full results. The extensions perform no model training. Full runs write split-level metrics, blinding receipts and paired tests into submission_target/extension_results/. The compact audited summaries are in tables/extension-*.csv. The design and the required inputs are described in records/extension-protocol.md. Archived prediction files and checkpoints are supplied separately or recreated through the preceding benchmark workflow.
