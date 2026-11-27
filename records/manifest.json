@@ -1,0 +1,249 @@
+[
+  {
+    "file": "Lipophilicity.csv",
+    "sha256": "aed41590cb30609d51d8e08ad3ff06495a76e80e211358801f596b10da69bacd",
+    "rows": 4200,
+    "smiles": "smiles",
+    "label": "exp",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/Lipophilicity.csv",
+    "supplied_splits": {}
+  },
+  {
+    "file": "BBBP.csv",
+    "sha256": "d07a38487aeac5cee5508413e468043ef3097451d2a112701c2d60be9ec6b662",
+    "rows": 2050,
+    "smiles": "smiles",
+    "label": "p_np",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/BBBP.csv",
+    "supplied_splits": {}
+  },
+  {
+    "file": "delaney-processed.csv",
+    "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+    "rows": 1128,
+    "smiles": "smiles",
+    "label": "measured log solubility in mols per litre",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv",
+    "supplied_splits": {}
+  },
+  {
+    "file": "SAMPL.csv",
+    "sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72",
+    "rows": 642,
+    "smiles": "smiles",
+    "label": "expt",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/SAMPL.csv",
+    "supplied_splits": {}
+  },
+  {
+    "file": "caco2_wang.csv",
+    "sha256": "9955e66886120a30e89830e9c510942df6bf6d3dd4fd8e383560b3a88bf8fcc6",
+    "rows": 910,
+    "smiles": "Drug",
+    "label": "Y",
+    "sep": ",",
+    "source": "https://dataverse.harvard.edu/api/access/datafile/4259569?format=original",
+    "supplied_splits": {}
+  },
+  {
+    "file": "bace.csv",
+    "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+    "rows": 1513,
+    "smiles": "mol",
+    "label": "Class",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv",
+    "supplied_splits": {}
+  },
+  {
+    "file": "clintox.csv.gz",
+    "sha256": "7324a84a180ad9068d3847677c85d58e8432e82b3ae6ac95cf0e98b3a58d9697",
+    "rows": 1484,
+    "smiles": "smiles",
+    "label": "CT_TOX",
+    "sep": ",",
+    "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/clintox.csv.gz",
+    "supplied_splits": {}
+  },
+  {
+    "file": "herg.csv",
+    "sha256": "f2b00c05f12763c9da91d46246800e30925a626d5038e15eec366d633bdffe54",
+    "rows": 655,
+    "smiles": "Drug",
+    "label": "Y",
+    "sep": ",",
+    "source": "https://dataverse.harvard.edu/api/access/datafile/4259588?format=original",
+    "supplied_splits": {}
+  },
+  {
+    "file": "ppbr_az_human.tsv",
+    "sha256": "d65280fb74ea63ce4e19af9c8182d072eec6cd37755980cd23277cd4dc1dc9dc",
+    "rows": 1614,
+    "smiles": "Drug",
+    "label": "Y",
+    "sep": "\t",
+    "source": "https://dataverse.harvard.edu/api/access/datafile/6413140",
+    "supplied_splits": {},
+    "raw_file": "ppbr_az.tab",
+    "raw_sha256": "54c9520f4b6e04419b18bab7335583c3865d86fc53db40f74c2cff1577c8ec1b",
+    "filter": "Species == Homo sapiens, default PyTDC ADME loader"
+  },
+  {
+    "file": "CHEMBL4792_Ki.csv",
+    "sha256": "0291cb9ebf1b19c13c2662bd57842c61f145bd0fa8e57153864ec54bde9d7bf8",
+    "rows": 1471,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL4792_Ki.csv",
+    "supplied_splits": {
+      "train": 1174,
+      "test": 297
+    },
+    "published_cliff_fraction": 0.539768864717879
+  },
+  {
+    "file": "CHEMBL4616_EC50.csv",
+    "sha256": "d408e94001ec78d39a815b1e7e3071f4a1ca749dcc2cbb44566a4edb63b0779e",
+    "rows": 682,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL4616_EC50.csv",
+    "supplied_splits": {
+      "train": 543,
+      "test": 139
+    },
+    "published_cliff_fraction": 0.5205278592375366
+  },
+  {
+    "file": "CHEMBL237_EC50.csv",
+    "sha256": "769f9848469383cb8758feaafce269727e0b556a01e439597dc6409563396daf",
+    "rows": 955,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL237_EC50.csv",
+    "supplied_splits": {
+      "train": 762,
+      "test": 193
+    },
+    "published_cliff_fraction": 0.4774869109947644
+  },
+  {
+    "file": "CHEMBL244_Ki.csv",
+    "sha256": "38f8b8a3975c9641657caa1dd5b524c71fca229347437a2025426ccd01fc1aa4",
+    "rows": 3097,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL244_Ki.csv",
+    "supplied_splits": {
+      "test": 621,
+      "train": 2476
+    },
+    "published_cliff_fraction": 0.4772360348724572
+  },
+  {
+    "file": "CHEMBL234_Ki.csv",
+    "sha256": "ca8c6bb3c4081c7084439f0e111292d13ef18e117895c65e6ad7f3f2ee4765e8",
+    "rows": 3657,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL234_Ki.csv",
+    "supplied_splits": {
+      "train": 2924,
+      "test": 733
+    },
+    "published_cliff_fraction": 0.4386108832376265
+  },
+  {
+    "file": "CHEMBL237_Ki.csv",
+    "sha256": "fa0a5e47dcd6038240d9ae99ca8ac0812a7f600d59325d5401c0efee7bebd769",
+    "rows": 2603,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL237_Ki.csv",
+    "supplied_splits": {
+      "train": 2081,
+      "test": 522
+    },
+    "published_cliff_fraction": 0.42643104110641566
+  },
+  {
+    "file": "CHEMBL4005_Ki.csv",
+    "sha256": "ce2d3fa15311917a34e8ba5e5172b18c9a178a89a7e717b682039c6982a5eaf2",
+    "rows": 960,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL4005_Ki.csv",
+    "supplied_splits": {
+      "train": 767,
+      "test": 193
+    },
+    "published_cliff_fraction": 0.41770833333333335
+  },
+  {
+    "file": "CHEMBL264_Ki.csv",
+    "sha256": "82b1ad6089cb8f8bbeb1c26ed12ff6f7a22238e3249d1ee6f8b53682630f02c9",
+    "rows": 2862,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL264_Ki.csv",
+    "supplied_splits": {
+      "test": 574,
+      "train": 2288
+    },
+    "published_cliff_fraction": 0.4161425576519916
+  },
+  {
+    "file": "CHEMBL3979_EC50.csv",
+    "sha256": "49c33ef7633b2a9c16c59229276ce6f7e68c8486b9d5354073d81eb55985e82d",
+    "rows": 1125,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL3979_EC50.csv",
+    "supplied_splits": {
+      "train": 899,
+      "test": 226
+    },
+    "published_cliff_fraction": 0.416
+  },
+  {
+    "file": "CHEMBL1862_Ki.csv",
+    "sha256": "5c795d6257b309b76b8e67cbd8b570ad414c59376ebfda00c4cf6334dd40e11e",
+    "rows": 794,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL1862_Ki.csv",
+    "supplied_splits": {
+      "train": 633,
+      "test": 161
+    },
+    "published_cliff_fraction": 0.4156171284634761
+  },
+  {
+    "file": "CHEMBL233_Ki.csv",
+    "sha256": "732af36c6cbe340822d9261d2f6cf9907ce59be12463a65bb3772ecc492c0250",
+    "rows": 3142,
+    "smiles": "smiles",
+    "label": "y [pEC50/pKi]",
+    "sep": ",",
+    "source": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL233_Ki.csv",
+    "supplied_splits": {
+      "train": 2512,
+      "test": 630
+    },
+    "published_cliff_fraction": 0.41183959261616804
+  }
+]
